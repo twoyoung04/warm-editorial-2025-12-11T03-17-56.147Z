@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-display: "Cormorant Garamond", "Lora", "Crimson Pro", serif;
+  --font-body: "Lora", "Crimson Text", "Noto Serif SC", serif;
+  --font-sans: "Inter", "Noto Sans SC", sans-serif;
+  --font-chinese: "Noto Serif SC", "Source Han Serif SC", serif;
+
+  /* Warm Editorial Colors */
+  --color-bg-primary: #FFF8F0;          /* 米白/纸张白 */
+  --color-bg-secondary: #F7F6E3;        /* 浅米色 */
+  --color-bg-tertiary: #FEF3E2;         /* 更浅的米色 */
+  
+  --color-surface: #FFFFFF;             /* 纯白卡片 */
+  --color-surface-tint: rgba(212, 175, 55, 0.05); /* 金色浅色调 */
+  
+  --color-accent-primary: #D97706;      /* 温暖橙棕 */
+  --color-accent-secondary: #92400E;    /* 深棕 */
+  --color-accent-gold: #D4AF37;         /* 金色（装饰）*/
+  
+  --color-text-primary: #3E2723;        /* 深棕（主要文字） */
+  --color-text-secondary: #5D4037;      /* 棕色（次要文字） */
+  --color-text-tertiary: #78716C;       /* 浅棕灰（辅助） */
+  --color-text-accent: #D97706;         /* 强调橙棕 */
+  
+  --color-border-light: #E7E5E4;        /* 浅边框 */
+  --color-border-medium: #D6D3D1;       /* 中度边框 */
+  --color-divider: rgba(120, 113, 108, 0.15);
+
+  /* Effects */
+  --shadow-soft: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    @apply antialiased bg-bg-primary text-text-primary;
+  }
+  
+  body {
+    @apply overflow-x-hidden font-body text-lg leading-relaxed;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-normal tracking-tight text-text-primary;
+  }
+  
+  ::selection {
+    @apply bg-accent-primary text-white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-bg-primary;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-accent-secondary rounded-full opacity-50 hover:bg-accent-primary transition-colors;
+  }
+}
+
+@layer components {
+  .container-editorial {
+    @apply max-w-[1200px] mx-auto px-8 md:px-16; /* 大留白 */
+  }
+  
+  /* Editorial Typography */
+  .hero-title {
+    @apply font-display text-6xl md:text-8xl lg:text-9xl leading-[1.1] tracking-tight text-text-primary;
+  }
+  
+  .section-title {
+    @apply font-display text-4xl md:text-6xl leading-[1.2] tracking-wide text-text-primary mb-12 font-light;
+  }
+  
+  .card-title {
+    @apply font-display text-2xl md:text-3xl font-medium leading-snug text-text-primary group-hover:text-accent-primary transition-colors duration-300;
+  }
+  
+  .body-text {
+    @apply font-body text-lg leading-[1.8] text-text-secondary;
+  }
+  
+  .label-text {
+    @apply font-sans text-sm font-medium tracking-[0.1em] uppercase text-text-tertiary;
+  }
+
+  /* Components */
+  .editorial-card {
+    @apply bg-surface p-8 md:p-12 transition-all duration-500 ease-out hover:-translate-y-2 hover:shadow-[0_20px_50px_rgba(0,0,0,0.08)];
+  }
+  
+  .btn-editorial {
+    @apply inline-flex items-center gap-2 px-8 py-3 font-sans text-sm tracking-widest uppercase border border-accent-secondary text-accent-secondary hover:bg-accent-secondary hover:text-white transition-all duration-300;
+  }
+
+  /* Images */
+  .img-editorial {
+    @apply w-full h-full object-cover grayscale-[0.1] hover:grayscale-0 transition-all duration-700;
+  }
+}

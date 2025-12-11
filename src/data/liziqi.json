@@ -1,0 +1,312 @@
+{
+  "source": "YouTube channel",
+  "dataset_type": "channel_full_with_shorts_v1",
+  "last_updated": "2025-11-22",
+  "channel": {
+    "channel_url": "https://www.youtube.com/@cnliziqi",
+    "name": "李子柒 Liziqi",
+    "handle": "@cnliziqi",
+    "approx_subscribers": "≈28.9M",
+    "approx_video_count": "131",
+    "languages": [
+      "Mandarin Chinese",
+      "English"
+    ],
+    "headline": "这里是李子柒YouTube官方频道哦",
+    "positioning_summary": "李子柒展现中国传统乡村生活与手工艺之美，记录从田间到餐桌的全过程，传承东方非遗文化。她以诗意画面展示四季更替中的美食制作、传统工艺、田园劳作，营造宁静治愈的生活美学。",
+    "target_audience_summary": [
+      "对中国传统文化和乡村生活美学感兴趣的全球观众",
+      "追求慢生活、手作、自给自足生活方式的人群",
+      "美食爱好者和传统工艺文化传承关注者",
+      "寻求视觉治愈和精神放松的都市人群"
+    ],
+    "social_links": [
+      {
+        "platform": "Douyin",
+        "url": "https://www.douyin.com/user/MS4wLjABAAAAPCnTQLqza4Xqu-uO7KZHcKuILkO7RRz2oapyOC04AQ0"
+      }
+    ],
+    "visual_style_summary": {
+      "overall_mood": "温暖自然的暖色调、电影级画质、田园诗意氛围，强调四季变化与自然光影",
+      "typography_on_thumbnails": "双语标题（中英文），清晰易读的白色或黄色字体，通常叠加在画面上方或中心",
+      "typical_scenes": [
+        "田园劳作场景：播种、收获、采摘",
+        "传统厨房烹饪：灶台、土灶、炊烟",
+        "手工艺制作：纺织、染布、木工、蜀绣",
+        "四季自然景观：花开、雪景、秋收、春耕",
+        "传统建筑环境：木质房屋、庭院、竹林",
+        "食材特写：蔬果、食物成品、餐桌布置"
+      ]
+    },
+    "channel_images": {
+      "avatar": {
+        "url": "approx: https://yt3.googleusercontent.com/ytc/...（频道头像）",
+        "type": "square_portrait",
+        "approx_description": "李子柒的个人头像或品牌标识，通常是她在自然环境中的形象",
+        "notes": "适合作为网站头像、品牌标志、关于页面的代表图"
+      },
+      "banner": {
+        "url": "approx: 频道横幅背景",
+        "approx_description": "田园风光或四季景色的宽幅横图，展现乡村生活的诗意画面",
+        "suggested_recreation": "使用田园风景、四季元素、传统建筑的宽幅照片，配以暖色调滤镜，营造温馨宁静的氛围。可以包含手工艺品、农作物或自然景观作为视觉焦点。"
+      }
+    }
+  },
+  "playlists": [
+    {
+      "title": "李子柒 ●适时而食 | Seasonal diet | Liziqi",
+      "url": "https://www.youtube.com/playlist?list=PLF-q-IGQQb1vmxHyoW925YeVrnKR8wOnU",
+      "theme": "按季节记录食材从种植到烹饪的完整生命周期，展现应时而食的生活哲学",
+      "typical_visuals": "农作物生长过程、田间劳作、时令食材特写、传统烹饪场景"
+    },
+    {
+      "title": "李子柒 ●热门视频精选 ▎Liziqi：Top videos",
+      "url": "https://www.youtube.com/playlist?list=PLF-q-IGQQb1s75tOIMBKaXFH6JEweFmsU",
+      "theme": "频道最受欢迎的代表性作品合集",
+      "typical_visuals": "高观看量视频封面，涵盖美食、手工艺、田园生活多个主题"
+    },
+    {
+      "title": "Winter 冬之卷",
+      "url": "https://www.youtube.com/playlist?list=PLF-q-IGQQb1srtq78-PURBflRciBrf75x",
+      "theme": "冬季主题系列：腊味、火锅、御寒美食、冬日手作",
+      "typical_visuals": "雪景、炊烟、热气腾腾的食物、温暖的室内场景、冬季食材"
+    },
+    {
+      "title": "Summer 夏之卷",
+      "url": "https://www.youtube.com/playlist?list=PLF-q-IGQQb1vS3FWBmiGeWa673kqBy33M",
+      "theme": "夏季主题系列：水果、冰品、清凉美食、夏日田园",
+      "typical_visuals": "瓜果特写、冰淇淋制作、绿意盎然的田野、清爽的夏季食物"
+    },
+    {
+      "title": "Autumn 秋之卷",
+      "url": "https://www.youtube.com/playlist?list=PLF-q-IGQQb1sx_eULP-Dqs10OUlRHJeyH",
+      "theme": "秋季主题系列：丰收、坚果、秋季时令蔬果",
+      "typical_visuals": "金黄色调、收获场景、南瓜、板栗、玉米等秋季作物"
+    },
+    {
+      "title": "Spring 春之卷",
+      "url": "approx: https://www.youtube.com/playlist?list=...",
+      "theme": "春季主题系列：春耕、花开、春日时令美食",
+      "typical_visuals": "花朵盛开、嫩绿新芽、播种场景、春季食材"
+    },
+    {
+      "title": "传统工艺 | Traditional handicraft | Liziqi",
+      "url": "https://www.youtube.com/playlist?list=PLF-q-IGQQb1tXQ45-RsEnaXGP4u_dgcmW",
+      "theme": "中国传统手工艺制作过程：蓝印花布、蜀绣、木工、竹编等",
+      "typical_visuals": "手工制作特写、传统工具、成品展示、制作过程分步镜头"
+    },
+    {
+      "title": "东方非遗传承 | Oriental intangible cultural heritage",
+      "url": "approx: https://www.youtube.com/playlist?list=...",
+      "theme": "非物质文化遗产传承与展示",
+      "typical_visuals": "非遗技艺、传统文化元素、匠人手作"
+    },
+    {
+      "title": "李子柒 ●饮食以节 | Chinese festival food",
+      "url": "approx: https://www.youtube.com/playlist?list=...",
+      "theme": "中国传统节日美食制作",
+      "typical_visuals": "节日氛围、传统美食、节庆装饰、仪式感场景"
+    },
+    {
+      "title": "李子柒●花开有声 | Sound of blooming flowers",
+      "url": "approx: https://www.youtube.com/playlist?list=...",
+      "theme": "以花为主题的系列，展现植物之美",
+      "typical_visuals": "花卉特写、花开延时、花艺制作、自然美景"
+    }
+  ],
+  "sample_videos": [
+    {
+      "title": "送给所有知道我名字的人！For Everyone Who Knows My Name.丨Liziqi Channel",
+      "url": "https://www.youtube.com/watch?v=8Cg3p9K0il4",
+      "video_id": "8Cg3p9K0il4",
+      "category": "Traditional Craft • Culture • Music",
+      "high_level_summary": "李子柒回归之作，制作蜀锦绒花并演唱《花开有声》。视频展现了蜀锦和绒花这两项非遗技艺的完整制作过程，传递对观众的祝福。画面唯美，情感真挚，是文化传承与艺术表达的结合。",
+      "thumbnails": {
+        "maxres": "https://img.youtube.com/vi/8Cg3p9K0il4/maxresdefault.jpg",
+        "hq": "https://img.youtube.com/vi/8Cg3p9K0il4/hqdefault.jpg"
+      },
+      "thumbnail_approx_description": "李子柒身着传统服饰，手持绒花，背景是精美的蜀锦，画面色彩绚丽温暖",
+      "views": "28.8M",
+      "published": "1年前"
+    },
+    {
+      "title": "拿柴房造了一个森林衣帽间~I turned the Woodshed into a Forest-Themed Closet.丨Liziqi Channel",
+      "url": "https://www.youtube.com/watch?v=JJL3ZKrHeKM",
+      "video_id": "JJL3ZKrHeKM",
+      "category": "DIY • Home Renovation • Lifestyle",
+      "high_level_summary": "将废弃柴房改造成森林主题衣帽间的全过程。从清理、设计到装饰，展现了李子柒的审美与动手能力。最终呈现出的空间充满自然气息，实用又美观。",
+      "thumbnails": {
+        "maxres": "https://img.youtube.com/vi/JJL3ZKrHeKM/maxresdefault.jpg",
+        "hq": "https://img.youtube.com/vi/JJL3ZKrHeKM/hqdefault.jpg"
+      },
+      "thumbnail_approx_description": "木质衣帽间内部，绿植装饰，温馨的灯光照明，展现森林主题的室内空间",
+      "views": "26.6M",
+      "published": "1年前"
+    },
+    {
+      "title": "奶奶的衣柜坏了，给她翻新了一下。My grandma's wardrobe was broken, so I gave it a makeover.丨Liziqi Channel",
+      "url": "https://www.youtube.com/watch?v=IrXjnw8BpM0",
+      "video_id": "IrXjnw8BpM0",
+      "category": "DIY • Family • Renovation",
+      "high_level_summary": "为奶奶修复和翻新旧衣柜，展现孙女对奶奶的关爱。视频记录了衣柜修复的细节过程，传递温暖的家庭情感和对旧物的珍惜。",
+      "thumbnails": {
+        "maxres": "https://img.youtube.com/vi/IrXjnw8BpM0/maxresdefault.jpg",
+        "hq": "https://img.youtube.com/vi/IrXjnw8BpM0/hqdefault.jpg"
+      },
+      "thumbnail_approx_description": "李子柒在修复木质衣柜，手持工具，专注的工作场景",
+      "views": "29.3M",
+      "published": "1年前"
+    },
+    {
+      "title": "我们中国人的开门七件事，柴米油盐酱醋茶 Firewood, rice, oil, salt, soy sauce, vinegar, and tea丨Liziqi Channel",
+      "url": "https://www.youtube.com/watch?v=u-xS-dkz3a0",
+      "video_id": "u-xS-dkz3a0",
+      "category": "Food • Culture • Daily Life",
+      "high_level_summary": "系统展现中国传统生活必需品「开门七件事」的获取与制作过程。从砍柴、种稻到酿醋、制茶，完整呈现传统生活方式的方方面面，体现自给自足的生活智慧。",
+      "thumbnails": {
+        "maxres": "https://img.youtube.com/vi/u-xS-dkz3a0/maxresdefault.jpg",
+        "hq": "https://img.youtube.com/vi/u-xS-dkz3a0/hqdefault.jpg"
+      },
+      "thumbnail_approx_description": "柴米油盐酱醋茶七样物品的精美排列展示，传统器皿盛装",
+      "views": "34.9M",
+      "published": "4年前"
+    },
+    {
+      "title": "The life of purple rice, pumpkins, and … peanuts紫米南瓜的一生…，还有花生丨Liziqi Channel",
+      "url": "https://www.youtube.com/watch?v=rJSZfrJFluw",
+      "video_id": "rJSZfrJFluw",
+      "category": "Food • Farming • Seasonal",
+      "high_level_summary": "记录紫米、南瓜和花生从播种到收获，再到烹饪的完整过程。展现农作物的生长周期和多样化的烹饪方法，体现应季而食的理念。",
+      "thumbnails": {
+        "maxres": "https://img.youtube.com/vi/rJSZfrJFluw/maxresdefault.jpg",
+        "hq": "https://img.youtube.com/vi/rJSZfrJFluw/hqdefault.jpg"
+      },
+      "thumbnail_approx_description": "紫米、南瓜和花生的组合展示，色彩丰富，食材特写",
+      "views": "67.0M",
+      "published": "5年前"
+    },
+    {
+      "title": "You wouldn't expect that today's video is called \"The Life of Potato\"! 你们都没想到这期的视频会叫\"土豆的一生\"吧！|Liziqi",
+      "url": "https://www.youtube.com/watch?v=0gNY0KZ2nyY",
+      "video_id": "0gNY0KZ2nyY",
+      "category": "Food • Farming • Lifestyle",
+      "high_level_summary": "以幽默的标题展开，记录土豆从种植到制作各种美食的过程。包括土豆粉、薯片等多种做法，展现一种食材的多样化利用。",
+      "thumbnails": {
+        "maxres": "https://img.youtube.com/vi/0gNY0KZ2nyY/maxresdefault.jpg",
+        "hq": "https://img.youtube.com/vi/0gNY0KZ2nyY/hqdefault.jpg"
+      },
+      "thumbnail_approx_description": "土豆及其制成品的展示，可能包含田间采挖场景",
+      "views": "51.2M",
+      "published": "5年前"
+    },
+    {
+      "title": "\"The life of rapeseed oil\"《菜籽油的一生》之*钵钵鸡,蛋黄酥,油焖笋,咸蛋黄小龙虾)哈！哈！丨Liziqi Channel",
+      "url": "https://www.youtube.com/watch?v=HyoWTJtp4a4",
+      "video_id": "HyoWTJtp4a4",
+      "category": "Food • Cooking • Traditional Process",
+      "high_level_summary": "从油菜花种植到榨油，再到用菜籽油烹饪多道美食的完整过程。展现传统榨油工艺和川渝美食的制作，色香味俱全。",
+      "thumbnails": {
+        "maxres": "https://img.youtube.com/vi/HyoWTJtp4a4/maxresdefault.jpg",
+        "hq": "https://img.youtube.com/vi/HyoWTJtp4a4/hqdefault.jpg"
+      },
+      "thumbnail_approx_description": "金黄色的菜籽油和用其烹制的美食，可能包含油菜花田景观",
+      "views": "56.7M",
+      "published": "5年前"
+    },
+    {
+      "title": "A pot of wine among watermelon fields.So…The life of watermelons and grapes?瓜间一壶酒，西瓜和葡萄的一生？丨Liziqi",
+      "url": "https://www.youtube.com/watch?v=kgEgOi32CE0",
+      "video_id": "kgEgOi32CE0",
+      "category": "Food • Summer • Farming",
+      "high_level_summary": "夏日主题视频，记录西瓜和葡萄的种植收获，以及葡萄酒的酿制过程。画面清新，充满夏日田园的惬意氛围。",
+      "thumbnails": {
+        "maxres": "https://img.youtube.com/vi/kgEgOi32CE0/maxresdefault.jpg",
+        "hq": "https://img.youtube.com/vi/kgEgOi32CE0/hqdefault.jpg"
+      },
+      "thumbnail_approx_description": "西瓜和葡萄的田园场景，可能包含西瓜地、葡萄架的画面",
+      "views": "91.5M",
+      "published": "5年前"
+    },
+    {
+      "title": "Wine table of winding canal—an exciting by-product of watching TV!这是一个看电视看出来的曲水流觞桌！丨Liziqi Channel",
+      "url": "https://www.youtube.com/watch?v=RagTZHPrn_o",
+      "video_id": "RagTZHPrn_o",
+      "category": "DIY • Traditional Culture • Craftsmanship",
+      "high_level_summary": "受古代「曲水流觞」启发，制作了一张带水渠的创意餐桌。展现创意设计和木工技艺，最终在桌上流水饮酒，富有文化趣味。",
+      "thumbnails": {
+        "maxres": "https://img.youtube.com/vi/RagTZHPrn_o/maxresdefault.jpg",
+        "hq": "https://img.youtube.com/vi/RagTZHPrn_o/hqdefault.jpg"
+      },
+      "thumbnail_approx_description": "独特的带水渠的木质餐桌，水流其中，展现古典文化创意",
+      "views": "20.3M",
+      "published": "4年前"
+    },
+    {
+      "title": "喝的是茶，过的是生活 Tea is more than a drink, but a lifestyle.丨Liziqi Channel",
+      "url": "https://www.youtube.com/watch?v=3KfvUCKxCts",
+      "video_id": "3KfvUCKxCts",
+      "category": "Tea • Culture • Lifestyle",
+      "high_level_summary": "从茶树采摘到制茶、品茶的全过程，展现中国茶文化的深厚底蕴。画面宁静雅致，传递茶道即生活之道的理念。",
+      "thumbnails": {
+        "maxres": "https://img.youtube.com/vi/3KfvUCKxCts/maxresdefault.jpg",
+        "hq": "https://img.youtube.com/vi/3KfvUCKxCts/hqdefault.jpg"
+      },
+      "thumbnail_approx_description": "茶具、茶汤、茶园等元素，展现茶文化的雅致氛围",
+      "views": "21.7M",
+      "published": "4年前"
+    }
+  ],
+  "classification_legend": {
+    "thumbnail_primary_subject_types": {
+      "person_portrait": "人物近景头像或半身照，人物是画面主角",
+      "person_and_environment": "人物与环境结合，展现人与场景的互动，人物仍占据重要位置",
+      "food_closeup": "食物、餐桌、饮品的特写镜头，强调美食呈现",
+      "brand_event": "品牌活动、快闪店、展览等商业场景",
+      "festive_scene": "节日、生日、庆典等具有仪式感的场景",
+      "fashion_full_body": "穿搭、礼服、时装等全身或3/4身展示",
+      "craft_process": "手工艺制作过程、工具使用、技艺展示",
+      "nature_landscape": "自然风光、田园景色、四季景观",
+      "ingredient_harvest": "食材采摘、农作物收获场景"
+    },
+    "recommended_website_slots_types": {
+      "hero_main_visual": "首页首屏主视觉，需要强烈视觉冲击力",
+      "hero_secondary_visual": "首屏右侧或辅助位置的次要视觉",
+      "about_section_portrait": "关于页面的肖像照片，展现个人形象",
+      "lifestyle_gallery": "生活方式/日常图集的一个tile，展现生活片段",
+      "food_or_routine_section": "食物/饮食/日常作息相关区块",
+      "brand_collab_section": "品牌合作/活动展示区",
+      "festive_or_special_chapter": "节日/生日/特别篇章节展示",
+      "fashion_or_lookbook_section": "穿搭/审美/lookbook模块",
+      "social_proof_or_testimonial_mood": "口碑/评价区域的情绪氛围图",
+      "craft_heritage_section": "传统工艺/非遗文化展示区",
+      "seasonal_content_section": "四季主题内容区块",
+      "behind_the_scenes": "幕后花絮/制作过程展示区"
+    }
+  },
+  "shorts": {
+    "note": "该频道主要专注于长视频内容（10-20分钟），目前没有 Shorts 短视频内容。李子柒的内容特点是需要完整叙事展现从原料到成品的过程，不适合短视频格式。",
+    "items": []
+  },
+  "additional_notes": {
+    "content_characteristics": [
+      "每个视频都是完整的叙事：从食材种植/原料获取 → 加工制作 → 成品呈现",
+      "强调过程的仪式感和时间的积淀",
+      "极少使用快节奏剪辑，注重画面的沉浸感",
+      "双语字幕（中英文）覆盖全部视频",
+      "背景音乐以传统乐器和自然声效为主"
+    ],
+    "website_design_suggestions": {
+      "color_palette": "暖色调为主：米黄、木质棕、田园绿、自然蓝，避免过度鲜艳的颜色",
+      "typography": "中英文双语显示，中文可用宋体或仿宋等传统字体，英文用优雅的衬线字体",
+      "layout_style": "采用卡片式布局展示视频，每个卡片包含缩略图、标题、观看数、时长",
+      "imagery_usage": "首屏可用四季轮播图，展现不同季节的田园美景；各区块配以对应主题的高清图片",
+      "interactive_elements": "季节标签筛选、主题分类导航（美食/手工艺/日常）、播放列表快速访问"
+    },
+    "image_extraction_priority": [
+      "视频缩略图（已通过 YouTube API 可获取）",
+      "频道头像和横幅（通过频道页面元素可获取）",
+      "播放列表封面图（使用播放列表第一个视频的缩略图）",
+      "如需更多图片素材，建议从视频帧中截取关键画面"
+    ]
+  }
+}
